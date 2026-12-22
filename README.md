@@ -1,5 +1,7 @@
 # InboxMCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-breakcold-inboxmcp-7d77a4f9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-breakcold-inboxmcp-7d77a4f9)
+
 <img src="assets/logo.png" alt="InboxMCP" width="96" height="96">
 
 **LinkedIn, WhatsApp, Telegram and Instagram in your AI assistant.**
